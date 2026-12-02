@@ -1,4 +1,4 @@
-# Drosophila — simulador de optogenética
+# Drosophila  simulador de optogenética
 
 Sandbox educativo de [Axolotl Discovery](https://axolotl-discovery.github.io/) para aprender optogenética jugando con el cerebro completo de la mosca de la fruta: 138 639 neuronas y 15 millones de conexiones reales.
 
